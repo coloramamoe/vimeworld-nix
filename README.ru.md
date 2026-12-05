@@ -4,6 +4,8 @@
 
 [English version](README.md)
 
+![Лаунчер VimeWorld](preview.png)
+
 ```bash
 nix run github:coloramamoe/vimeworld-nix
 ```
