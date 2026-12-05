@@ -7,6 +7,7 @@ VimeWorld launcher for Nix/NixOS. Runs the official `.deb` in an FHS sandbox.
 ```bash
 nix run github:coloramamoe/vimeworld-nix
 ```
+<img width="128" height="128" alt="image" src="https://github.com/user-attachments/assets/6410d995-7023-4a51-bb49-05f4d5edb13c" />
 
 ## NixOS
 
